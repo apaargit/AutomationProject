@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="All Test Suite">
+    <groups>
+        <run>
+            <include name="Error_Handling"/>
+        </run>
+    </groups>
+    <test verbose="2" preserve-order="true" name="D:/Workspace2/ScratchFramework">
+        <classes>
+            <class name="TestComponents.AppTest">
+            <methods>
+                <include name="submitOrderTest"/>
+        </methods>
+        </class>
+            <class name="PageObjects.NewObject">
+                <methods>
+                    <include name="launchBrowser"/>
+                    <include name="tearDown"/>
+                </methods>
+
+            </class>
+            <class name="TestComponents.ErrorValidations">
+                <methods>
+                    <include name="submitOrderTest"/>
+                    <include name="productDisplayError"/>
+                    <include name="orderHistoryTest"/>
+                </methods>
+
+            </class>
+
+        </classes>
+    </test>
+</suite>
